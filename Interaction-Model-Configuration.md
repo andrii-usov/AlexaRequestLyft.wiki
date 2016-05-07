@@ -1,19 +1,19 @@
 **Intents:**
 
-{
-  "intents": [
-    {
-      "intent": "RequestLyft",
-      "slots": [
-        {
-          "name": "Destination",
-          "type": "AMAZON.LITERAL"
-        }
+`{`
+  `"intents": [`
+    `{`
+      `"intent": "RequestLyft",`
+      `"slots": [`
+        `{`
+          `"name": "Destination",`
+          `"type": "AMAZON.LITERAL"`
+        `}`
         
-      ]
-    }
-  ]
-}
+      `]`
+    `}`
+  `]`
+`}`
 
 
 
