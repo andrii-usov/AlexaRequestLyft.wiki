@@ -1,40 +1,62 @@
 **Intents:**
 
 `{`
-
-`  "intents": [`
-
-`    {`
-
-`      "intent": "RequestLyft",`
-
-`      "slots": [`
-
-`        {`
-
-`          "name": "Destination",`
-
-`          "type": "AMAZON.LITERAL"`
-
-`        }`
-        
-`      ]`
-
-`    }`
-
-`  ]`
-
+  `"intents": [`
+    `{`
+      `"intent": "SetDestination",`
+      `"slots": [`
+        `{`
+          `"name": "Destination",`
+          `"type": "ADDRESS"`
+        `}`
+      `]`
+    `},`
+    `{`
+      `"intent": "AMAZON.HelpIntent"`
+    `},`
+    `{`
+      `"intent": "AMAZON.StopIntent"`
+    `},`
+    `{`
+      `"intent": "AMAZON.YesIntent"`
+    `},`
+    `{`
+      `"intent": "AMAZON.CancelIntent"`
+    `},`
+    `{`
+      `"intent": "AMAZON.NoIntent"`
+    `}`
+  `]`
 `}`
 
 
 **Sample Utterances:**
 
-RequestLyft ask Lyft to request a ride
+...
+080 EAST 16 STREET
 
-RequestLyft ask Lyft for a ride
+1824 EAST 19 STREET
 
-RequestLyft request Lyft ride
+1464 CONEY ISLAND AVENUE
 
-RequestLyft call a Lyft
+1665 WEST 2 STREET
 
-RequestLyft ask Lyft to request a ride
+1664 WEST 1 STREET
+
+1731 EAST 2 STREET
+
+1043 EAST 16 STREET
+
+47th Street - The Diamond District
+
+9/11 Memorial & Museum
+
+9/11 Tribute Center
+
+Alice Austen House Museum
+
+Alice Tully Hall
+
+Alliance for Coney Island
+
+....
